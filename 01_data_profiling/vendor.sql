@@ -14,17 +14,9 @@ WHERE vendor_category IS NULL
     OR region IS NULL
     OR postal_code IS NULL
     OR acquiring_bank IS NULL;
+    -- the results show there are 33 rows that have null values in the columns country, region and postal code. 
+    -- In these rows, country is the placeholder text 'Unknown', not NULL.
 
-SELECT *
-FROM vendor
-WHERE postal_code IS NULL;
-
-    -- the result shows that region and postal_code for vendor_id 17 are NULL.
-    -- vendor_type is Online, which at first glance seems consistent with the other online vendors.
-    -- but the other online vendors have real values for region and postal_code, so vendor_id 17 is an isolated case.
-    -- also, vendor_name, vendor_category, country and acquiring_bank all contain the
-    -- placeholder text "Unknown" / "Unclassified" instead of real values. this isn't missing data;
-    -- it looks like a catch-all placeholder vendor rather than a real business.
 
 -- STEP 2: checking text consistency in region.
 SELECT region, COUNT(*) AS frequency
