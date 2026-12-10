@@ -1,1 +1,1 @@
-# banking-fraud-detection-sql
+# banking-fraud-detection
