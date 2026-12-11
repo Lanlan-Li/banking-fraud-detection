@@ -15,7 +15,7 @@ Card payments ..... monthly Bill Payment rows from Chequing (paid_card_id set)
 
 Run:    python3 generate_banking_fraud.py
 Needs:  faker, and schema.sql in the same folder
-Output: banking_fraud.db and fraud_answer_key.csv
+Output: banking_fraud.db
 """
 
 import calendar
